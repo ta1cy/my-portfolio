@@ -41,3 +41,21 @@ To deploy on GitHub Pages:
 ## License
 
 MIT
+
+
+## Your "Cheat Sheet" for Future Updates
+
+Whenever you change your portfolio (e.g., add a new project next month), just follow this 3-step loop:
+
+### 1. Edit & Test
+- Make changes in VS Code.
+- Test with `npm run dev`.
+- Save Source: `git add .` → `git commit` → `git push` (to my-portfolio).
+
+### 2. Build
+- Run: `npm run build`
+- (This updates the `out` folder).
+
+### 3. Deploy
+- Copy the contents of `out` into your `ta1cy.github.io` folder.
+- Push that folder to GitHub.
